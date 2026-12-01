@@ -326,7 +326,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .journey-card ul { display: grid; gap: 6px; margin: 10px 0 0; padding-left: 18px; color: #b7c5c9; font-size: 0.79rem; }
 .skills { padding: 78px 0 84px; border-bottom: 1px solid var(--line); }
 .skills-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
-.skills-heading p, .projects-heading p, .certificates-heading p { margin: 0; color: var(--muted); font-size: 0.85rem; }
+.skills-heading p, .projects-heading p, .pitches-heading p, .certificates-heading p { margin: 0; color: var(--muted); font-size: 0.85rem; }
 .skills-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
 .skill {
     min-height: 64px;
@@ -343,7 +343,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .skill::before { color: var(--accent); font: 0.67rem var(--mono); content: "↗"; }
 .projects { padding: 84px 0 88px; border-bottom: 1px solid var(--line); }
 .projects-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 30px; }
-.projects-heading p, .certificates-heading p { max-width: 370px; }
+.projects-heading p, .pitches-heading p, .certificates-heading p { max-width: 370px; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .project-card {
     display: flex;
@@ -380,6 +380,38 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .project-link span { transition: transform 180ms ease; }
 .project-link:hover { color: var(--accent-soft); }
 .project-link:hover span { transform: translate(2px, -2px); }
+.pitches { padding: 84px 0 88px; border-bottom: 1px solid var(--line); }
+.pitches-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 30px; }
+.pitch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.pitch-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: rgba(23, 42, 51, 0.72);
+}
+.pitch-video { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; background: #071115; }
+.pitch-video img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 250ms ease, filter 250ms ease; }
+.pitch-video:hover img { transform: scale(1.04); filter: brightness(0.78); }
+.pitch-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: grid;
+    width: 54px;
+    height: 38px;
+    place-items: center;
+    border-radius: 11px;
+    background: #f00;
+    color: #fff;
+    font-size: 1.1rem;
+    transform: translate(-50%, -50%);
+    transition: transform 250ms ease;
+}
+.pitch-video:hover .pitch-play { transform: translate(-50%, -50%) scale(1.08); }
+.pitch-content { display: flex; flex-direction: column; align-items: flex-start; padding: 19px 20px 20px; }
+.pitch-content h3 { margin: 9px 0 16px; font-size: 1.05rem; }
+.pitch-content .project-link { margin-top: auto; }
 .certificates { padding: 84px 0 96px; }
 .certificates-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 30px; }
 .certificate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -495,9 +527,10 @@ footer { background: var(--paper); border-top: 1px solid var(--line); }
     .about-details > div { grid-template-columns: 100px minmax(0, 1fr); }
     .journey-section { padding: 60px 0; }
     .journey-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
-    .skills-heading, .projects-heading, .certificates-heading { align-items: start; flex-direction: column; }
+    .skills-heading, .projects-heading, .pitches-heading, .certificates-heading { align-items: start; flex-direction: column; }
     .skills-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .project-grid { grid-template-columns: 1fr; }
+    .pitch-grid { grid-template-columns: 1fr; }
     .certificate-grid { grid-template-columns: 1fr; }
     .project-card { min-height: 0; }
     .contact-inner { grid-template-columns: 1fr; gap: 38px; padding: 58px 22px; }

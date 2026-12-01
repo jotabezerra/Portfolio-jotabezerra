@@ -5,7 +5,7 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 [![SQL](https://img.shields.io/badge/Foco-SQL%20%26%20Banco%20de%20Dados-336791?style=flat-square)](https://jotabezerra.com.br)
 
-Portfólio pessoal estático desenvolvido com **HTML5** e **CSS3**, reunindo projetos, formação e certificações com foco em **Análise e Desenvolvimento de Sistemas (ADS)**, **SQL** e **Banco de Dados**.
+Portfólio pessoal estático desenvolvido com **HTML5** e **CSS3**, reunindo projetos, pitchs, formação e certificações com foco em **Análise e Desenvolvimento de Sistemas (ADS)**, **SQL** e **Banco de Dados**.
 
 ## Acesse o site
 
@@ -14,7 +14,8 @@ Portfólio pessoal estático desenvolvido com **HTML5** e **CSS3**, reunindo pro
 ## Destaques do repositório
 
 - **Interface estática e leve:** construída sem frameworks pesados, com folhas de estilo centralizadas em `css/styles.css`.
-- **Evidências e certificações:** imagens de apoio e certificados organizados em `assets/certificates/`.
+- **Pitchs de projetos:** cards com prévias e links para assistir às apresentações do Prato Local e DisasterEye no YouTube.
+- **Certificações:** certificados organizados em `assets/certificates/`, incluindo a credencial Oracle Agentic AI.
 - **Domínio próprio:** configurado para publicação em `jotabezerra.com.br`.
 
 ## Estrutura do projeto
@@ -27,6 +28,8 @@ Portfólio pessoal estático desenvolvido com **HTML5** e **CSS3**, reunindo pro
 │   └── certificates/
 │       ├── banco-de-dados-sql-udemy.png
 │       ├── honra-ao-merito.jpg
+│       ├── oracle-agentic-ai-foundations.png
+│       ├── oracle-agentic-ai-foundations.png
 │       ├── sqlite-alura.jpg
 │       └── tecnico-servicos-juridicos.jpg
 ├── css/
