@@ -366,6 +366,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .project-mark { color: #82989e; font-size: 1.05rem; }
 .project-card h3 { margin: 25px 0 8px; font-size: 1.16rem; letter-spacing: -0.02em; }
 .project-card p { margin: 0 0 20px; color: var(--muted); font-size: 0.84rem; line-height: 1.75; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: auto; }
 .project-link {
     display: inline-flex;
     align-items: center;
